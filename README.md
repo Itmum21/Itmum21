@@ -1,40 +1,32 @@
- # Hi, I'm Itmum Emtiaz
+# Hi, I'm Itmum Emtiaz 👋
 
-Undergraduate student at the University of South Florida pursuing Artificial Intelligence and Business Analytics.
+Undergraduate student at the University of South Florida studying Finance, Artificial Intelligence, and Business Analytics.
 
 ## About Me
-- Interested in AI, financial technology and data analytics
-- Experience in financial services and student leadership
-- Currently developing my programming and research skills
+- Background in banking, financial services, and student leadership
+- Interested in FinTech, investment analytics, and artificial intelligence
+- Passionate about data-driven financial and business solutions
 
 ## Technical Skills
-- Excel
+- Microsoft Excel
 - Python
-- R
+- R Programming
 - Tableau
+- Pandas & Scikit-learn
+- Statistical Analysis
+
+## Featured Projects
+- [Used Car Price Prediction](https://github.com/Itmum21/used-car-price-prediction) — Machine learning, regression analysis, and model evaluation.
 
 ## Currently Learning
 - SQL
 - Machine Learning
+- Financial Modeling
 - Predictive Analytics
 
 ## Research Interests
-- Artificial Intelligence
-- Financial Analytics
-- Data-Driven Decision Making
-  
-
-<!--
-**Itmum21/Itmum21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Artificial Intelligence in Finance
+- Quantitative Finance
+- Financial Technology
+- Investment Analytics
+- Risk Management
