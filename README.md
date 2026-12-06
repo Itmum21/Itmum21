@@ -22,7 +22,7 @@ Undergraduate student at the University of South Florida pursuing Artificial Int
 - Artificial Intelligence
 - Financial Analytics
 - Data-Driven Decision Making
-- 
+  
 
 <!--
 **Itmum21/Itmum21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
